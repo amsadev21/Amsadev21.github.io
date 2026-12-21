@@ -29,23 +29,18 @@
   <p>Fun, simple games for Android</p>
 </header>
 <main>
-  <div class="games" id="games"></div>
+  <!-- To add a game: copy one <div class="game"> block and put its pages in a folder (e.g. /bowlingfun/privacy.html). -->
+  <div class="games">
+    <div class="game">
+      <div class="ic" style="background:#2f7cf0">C</div>
+      <div>
+        <h2>CurlingFun</h2>
+        <p>Tabletop curling: vs CPU, on one phone, or 2 to 4 phones nearby without internet.</p>
+        <div class="links"><a href="curlingfun/">About</a><a href="curlingfun/privacy.html">Privacy policy</a></div>
+      </div>
+    </div>
+  </div>
 </main>
 <footer>Contact: <a href="mailto:amsa.dev21@gmail.com">amsa.dev21@gmail.com</a></footer>
-<script>
-  // To add a game: add one entry here and put its pages in a folder with the same name (e.g. /bowlingfun/privacy.html).
-  const GAMES = [
-    { folder: 'curlingfun', name: 'CurlingFun', text: 'Tabletop curling: vs CPU, on one phone, or 2 to 4 phones nearby without internet.', color: '#2f7cf0', letter: 'C' },
-  ];
-  document.getElementById('games').innerHTML = GAMES.map((g) => `
-    <div class="game">
-      <div class="ic" style="background:${g.color}">${g.letter}</div>
-      <div>
-        <h2>${g.name}</h2>
-        <p>${g.text}</p>
-        <div class="links"><a href="${g.folder}/">About</a><a href="${g.folder}/privacy.html">Privacy policy</a></div>
-      </div>
-    </div>`).join('');
-</script>
 </body>
 </html>

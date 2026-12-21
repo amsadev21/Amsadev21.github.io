@@ -2,7 +2,7 @@
 
 Website for Amsa Dev games.
 
-- `/` – list of all games (edit the `GAMES` list in `index.html` to add one)
+- `/` – list of all games (copy a game block in `index.html` to add one)
 - `/app-ads.txt` – AdMob authorized sellers file, shared by all apps (same publisher id)
 - `/<game>/` – each game's page, e.g. `/curlingfun/`
 - `/<game>/privacy.html` – each game's privacy policy
