@@ -7,4 +7,3 @@ Website for Amsa Dev games.
 - `/<game>/` – each game's page, e.g. `/curlingfun/`
 - `/<game>/privacy.html` – each game's privacy policy
 
-`/privacy.html` redirects to `/curlingfun/privacy.html` (old link).
